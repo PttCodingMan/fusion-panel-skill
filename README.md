@@ -32,3 +32,7 @@ echo "決策問題" | uv run ~/.claude/skills/fusion-panel/fan_out.py
 - `--json`：結構化輸出 `{results, meta}`
 - `--evidence-file <路徑>`：把研究步產出的證據包前置給離線席
 - `--profile confidential`：改走自架 vLLM 端點（機密內容不外送），需 `CONFIDENTIAL_BASE_URL`／`CONFIDENTIAL_API_KEY`
+
+## 授權
+
+[MIT](LICENSE)
